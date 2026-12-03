@@ -1887,6 +1887,10 @@ code {
   background: radial-gradient(circle, #f59e0b 0%, transparent 70%);
 }
 
+.app-tile-glow.glow-teal {
+  background: radial-gradient(circle, #14b8a6 0%, transparent 70%);
+}
+
 .app-tile-glow.glow-indigo {
   background: radial-gradient(circle, #6366f1 0%, transparent 70%);
 }
@@ -1944,6 +1948,16 @@ code {
   background: rgba(245, 158, 11, 0.14);
   border-color: rgba(245, 158, 11, 0.34);
   color: var(--accent-amber);
+}
+
+.app-tile-icon.icon-teal {
+  background: rgba(20, 184, 166, 0.14);
+  border-color: rgba(20, 184, 166, 0.34);
+  color: #14b8a6;
+}
+
+[data-theme="light"] .app-tile-icon.icon-teal {
+  color: #0d9488;
 }
 
 .app-status-badge {
