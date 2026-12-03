@@ -1879,6 +1879,10 @@ code {
   background: radial-gradient(circle, #f43f5e 0%, transparent 70%);
 }
 
+.app-tile-glow.glow-emerald {
+  background: radial-gradient(circle, #10b981 0%, transparent 70%);
+}
+
 .app-tile-glow.glow-indigo {
   background: radial-gradient(circle, #6366f1 0%, transparent 70%);
 }
@@ -1924,6 +1928,12 @@ code {
   background: rgba(99, 102, 241, 0.14);
   border-color: rgba(99, 102, 241, 0.32);
   color: var(--accent-indigo);
+}
+
+.app-tile-icon.icon-emerald {
+  background: rgba(16, 185, 129, 0.14);
+  border-color: rgba(16, 185, 129, 0.32);
+  color: var(--accent-emerald);
 }
 
 .app-status-badge {
